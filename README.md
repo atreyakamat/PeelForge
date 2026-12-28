@@ -1,19 +1,9 @@
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
 # 🪄 PeelForge Web - AI Background Remover
 
 A powerful, privacy-focused background removal tool that runs entirely in your browser. No servers, no uploads, no compromises.
 
-![PeelForge Demo](https://img.shields.io/badge/Demo-Live-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
-![React](https://img.shields.io/badge/React-18+-blue)
+![React](https://img.shields.io/badge/React-19-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5+-blue)
 
 ## ✨ Features
@@ -33,8 +23,8 @@ A powerful, privacy-focused background removal tool that runs entirely in your b
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/peelforge-web.git
-cd peelforge-web
+git clone https://github.com/atreyakamat/PeelForge.git
+cd PeelForge
 
 # Install dependencies
 npm install
@@ -57,7 +47,7 @@ npm run preview
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: React 18+ with TypeScript
+- **Frontend**: React 19 with TypeScript
 - **Build Tool**: Vite 7+
 - **AI Model**: RMBG-1.4 via Transformers.js
 - **Acceleration**: WebGPU (with WebAssembly fallback)
@@ -94,7 +84,7 @@ The app automatically detects and uses the best available acceleration:
 
 ## 📄 License
 
-MIT License - see [LICENSE](LICENSE) file for details.
+MIT. A `LICENSE` file has not been added to the repo yet.
 
 ## 🤝 Contributing
 
@@ -112,32 +102,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 <div align="center">
   <strong>🪄 Remove backgrounds like magic, right in your browser!</strong>
 </div>
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
